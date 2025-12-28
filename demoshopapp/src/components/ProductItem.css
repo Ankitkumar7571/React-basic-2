@@ -1,0 +1,33 @@
+
+.product-item {
+    display: flex;
+    justify-content: center;
+    align-items:center;
+    margin: 1rem 0;
+    padding: 1rem;
+    background-color:yellow;
+    border-radius: 10px;
+    box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+    width: 700px;
+    height: 200px;
+  }
+  
+  .product-item_description {
+    display: center;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .product-item_description h2 {
+    font-size: 1.25rem;
+    margin: 0 0 0.5rem 0;
+    color: #333;
+    display: flex;
+    justify-content: center;
+  }
+  
+  .product-item_price {
+    font-size: 1rem;
+    font-weight: bold;
+    color: green;
+  }
